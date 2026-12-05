@@ -29,7 +29,10 @@ Another way is to open is through START icon of MATLAB Start ⇒ Simulink ⇒ Li
 
 ## Observation
 
-<img width="886" height="420" alt="image" src="https://github.com/user-attachments/assets/7f6095ad-aaef-403a-8f89-784ecea36287" />
+<img width="1503" height="1502" alt="image" src="https://github.com/user-attachments/assets/38fb1077-0842-4275-b19a-de9776e01828" />
+
+<img width="1051" height="402" alt="image" src="https://github.com/user-attachments/assets/11919c44-0972-44e1-8705-0a14344da647" />
 
 
 ## Result
+Thus to simulate the speed control of DC motor using chopper has been simulated and verified successfully.
